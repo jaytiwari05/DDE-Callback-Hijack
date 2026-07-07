@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DDE-Callback-Hijack.vcxproj" Id="670b5779-32f3-4e99-ac1c-74482f247e8f" />
+</Solution>

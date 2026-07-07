@@ -1,0 +1,56 @@
+# Build output
+Debug/
+Release/
+x64/
+x86/
+ARM/
+ARM64/
+
+# Visual Studio temp / cache files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Intermediate build files
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.idb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.log
+*.vspscc
+*.vssscc
+
+# IntelliSense / browse info
+*.ncb
+*.aps
+*.bsc
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+
+# CMake (if ever used alongside VS)
+CMakeSettings.json
+CMakeCache.txt
+cmake_install.cmake
